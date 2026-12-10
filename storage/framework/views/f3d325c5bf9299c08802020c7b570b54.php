@@ -1,0 +1,2 @@
+<span class="badge text-bg-<?php echo e($report->statusColor()); ?>"><?php echo e($report->status); ?></span>
+<?php /**PATH D:\Pemrograman web\CampusCare_UAS\UAS_Dava_Albani_2507421026\CampusCare\resources\views/partials/status.blade.php ENDPATH**/ ?>
